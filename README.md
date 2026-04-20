@@ -20,9 +20,8 @@ Rice, Wheat, Maize, Cotton, Sugarcane, Chickpea, Lentil, Mango, Banana, Grapes, 
 Crop Recommendation Dataset (N, P, K, Temperature, Humidity, pH, Rainfall → Crop label)
 
 ## How to Run
-1. Unzip the folder
-2. Open `index.html` in any modern web browser
-3. No installation or internet required after opening
+1. Open `index.html` in any modern web browser
+2. No installation or internet required after opening
 
 ## Project Structure
 ```
